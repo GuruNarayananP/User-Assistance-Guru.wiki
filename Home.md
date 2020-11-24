@@ -9,3 +9,10 @@ Decide on the way you are going to address your user - which S&Gs to apply
 Decide on the deliverable to create
 ###### Principle #5
 Decide on the tool you will use to create your content
+
+# Information type in DITA
+| Information type | Description |
+--- | ---
+| concept | Use it to Provide conceptual information, answering the questions "what is this?" |
+| Task | Use it to Provide instructional information, answering the questions "How to do this?" |
+| Reference | Use to provide additional information |
