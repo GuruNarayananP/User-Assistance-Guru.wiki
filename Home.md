@@ -1,3 +1,6 @@
+# Table Of Contents;
+[Principles of Technical Writing](Principles-of-Technical-Writing)
+
 # Principles of Technical Writing
 ## Principle #1
 Decide whom are your writing for!
