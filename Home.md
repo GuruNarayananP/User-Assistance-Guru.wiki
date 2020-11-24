@@ -1,6 +1,6 @@
 # Table Of Contents:
-1.[Principles](# Principles-of-Technical-Writing)
-2.[Information type in DITA](# Information-type-in-DITA)
+1.[Principles](#-Principles-of-Technical-Writing)
+2.[Information type in DITA](#-Information-type-in-DITA)
 
 # Principles of Technical Writing
 ## Principle #1
