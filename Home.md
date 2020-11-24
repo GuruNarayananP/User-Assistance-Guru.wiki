@@ -16,3 +16,5 @@ Decide on the tool you will use to create your content
 | concept | Use it to Provide conceptual information, answering the questions "what is this?" |
 | Task | Use it to Provide instructional information, answering the questions "How to do this?" |
 | Reference | Use to provide additional information |
+
+![Trouble shooter ;-)](https://github.com/GuruNarayananP/User-Assistance-Guru/blob/main/Capture.PNG)
