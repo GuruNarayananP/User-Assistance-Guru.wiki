@@ -1,6 +1,9 @@
 # Table Of Contents:
-1.[Principles](#-Principles-of-Technical-Writing)
-2.[Information type in DITA](#-Information-type-in-DITA)
+1.[Principles](#Principles-of-Technical-Writing)
+
+2.[Information type in DITA](#Information-type-in-DITA)
+
+3.[To trouble shoot](#To-trouble-shoot-contact-here)
 
 # Principles of Technical Writing
 ## Principle #1
@@ -23,5 +26,5 @@ Decide on the tool you will use to create your content
 
 ![Trouble shooter ;-)](https://github.com/GuruNarayananP/User-Assistance-Guru/blob/main/Capture.PNG)
 
-## To trouble shoot contact here :-)
+# To trouble shoot contact here
 [gurunarayanan4296@gmail.com](mailto:gurunarayanan4296@gmail.com)
