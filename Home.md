@@ -1,5 +1,6 @@
 # Table Of Contents;
-[Principles of Technical Writing](Principles-of-Technical-Writing)
+1.[Principles of Technical Writing](Principles-of-Technical-Writing)
+2.[Principle #1](Principle-#1)
 
 # Principles of Technical Writing
 ## Principle #1
